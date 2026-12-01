@@ -15,6 +15,8 @@
           exec ${pkgs.bubblewrap}/bin/bwrap \
             --ro-bind /nix/store /nix/store \
             --ro-bind "$HOME" "$HOME" \
+            --ro-bind ${pkgs.stdenv.shell} /bin/sh \
+            --ro-bind ${pkgs.coreutils}/bin/env /usr/bin/env \
             --bind "$LLVM_PROJECT_ROOT" "$LLVM_PROJECT_ROOT" \
             --bind "$CCACHE_DIR" "$CCACHE_DIR" \
             --bind /tmp /tmp \
