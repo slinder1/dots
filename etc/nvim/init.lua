@@ -376,6 +376,7 @@ require('clangd_extensions').setup({
   },
 })
 -- "https://codeberg.org/andyg/leap.nvim",
+--[[
 local leap = require('leap')
 vim.keymap.set({'n', 'x', 'o'}, 's', '<Plug>(leap)')
 vim.keymap.set({ 'n' },             'S', '<Plug>(leap-from-window)')
@@ -389,6 +390,12 @@ leap.opts.preview_filter =
 leap.opts.equivalence_classes = { ' \t\r\n', '([{', ')]}', '\'"`' }
 leap.opts.safe_labels = {}
 leap.opts.labels = 'hjklhgfdsaqwerpoizxcv/.,mn'
+--]]
+-- 'folke/flash.nvim'
+local flash = require('flash')
+flash.setup({})
+vim.keymap.set({ 'n', 'x', 'o' }, 's', function() flash.jump() end)
+vim.keymap.set({ 'n', 'x', 'o' }, 'S', function() flash.treesitter() end)
 -- 'nvim-treesitter/nvim-treesitter',
 require('nvim-treesitter').setup({})
 -- 'nvim-treesitter/nvim-treesitter-context',

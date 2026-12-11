@@ -37,7 +37,8 @@
           conform-nvim
           diffs-nvim
           lazydev-nvim
-          leap-nvim
+          #leap-nvim
+          flash-nvim
           lualine-nvim
           nvim-lspconfig
           nvim-treesitter
