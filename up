@@ -49,6 +49,11 @@ home() (
     'nixpkgs#home-manager' -- switch --impure --flake "$ROOT/nix#default" --show-trace ||bail
 )
 
+flake() (
+  nix_qol ||bail
+  nix --extra-experimental-features 'flakes nix-commnd' flake update --flake "$ROOT/nix" ||bail
+)
+
 etc() (
   mkdir -p ~/.config ||bail
   cd "$ROOT"/etc ||bail
