@@ -5,6 +5,7 @@
   ...
 }:
 {
+  imports = [ inputs.pared.darwinModules.default ];
   system = {
     primaryUser = "scott";
     stateVersion = 6;
@@ -35,5 +36,10 @@
       killall Dock
       /System/Library/PrivateFrameworks/SystemAdministration.framework/Resources/activateSettings -u
     '';
+  };
+
+  programs.pared = {
+    enable = true;
+    defaultState = false;
   };
 }

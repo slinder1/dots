@@ -33,6 +33,10 @@
       url = "github:chenkeyv/telescope-find-pickers.nvim";
       flake = false;
     };
+    pared = {
+      url = "github:4evy/pared";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
