@@ -301,6 +301,26 @@
         "type": "github"
       }
     },
+    "pared": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798065412,
+        "narHash": "sha256-mOAf3nLDYgXpBRlNSE4la0M+uaol5Kxi7XjE1z8zCOQ=",
+        "owner": "4evy",
+        "repo": "pared",
+        "rev": "6e620924b4110112b64e270aeaf2a6426b780574",
+        "type": "github"
+      },
+      "original": {
+        "owner": "4evy",
+        "repo": "pared",
+        "type": "github"
+      }
+    },
     "praddle": {
       "inputs": {
         "crane": "crane",
@@ -332,6 +352,7 @@
         "neovim-nightly-overlay": "neovim-nightly-overlay",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs",
+        "pared": "pared",
         "praddle": "praddle",
         "telescope-find-pickers-nvim": "telescope-find-pickers-nvim",
         "v": "v"
